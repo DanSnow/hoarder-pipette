@@ -169,8 +169,8 @@ importers:
         specifier: 4.0.2
         version: 4.0.2
       image-size:
-        specifier: 2.1.0
-        version: 2.1.0
+        specifier: 2.2.0
+        version: 2.2.0
       knip:
         specifier: 6.48.0
         version: 6.48.0
@@ -4114,9 +4114,9 @@ packages:
     resolution: {integrity: sha512-hsBTNUqQTDwkWtcdYI2i06Y/nUBEsNEDJKjWdigLvegy8kDuJAS8uRlpkkcQpyEXL0Z/pjDy5HBmMjRCJ2gq+g==}
     engines: {node: '>= 4'}
 
-  image-size@2.1.0:
-    resolution: {integrity: sha512-6Dbisa46RsgeAh3TMSFL2i8+uIFG+/LRmz6Q2oscSJJvXo1sOw3EgNO4M8jPl1P+gR1atJLDPrpclX4IHz63sA==}
-    engines: {node: '>=18'}
+  image-size@2.2.0:
+    resolution: {integrity: sha512-93QTtmEv0UD26RTJfmxQvWzhlauWO1TizNPjCumqzlACXYmI7TlwRWWT2+M4at7kZwnj+WkMOW9XKI76eX0dWw==}
+    engines: {node: '>=22'}
     hasBin: true
 
   import-meta-resolve@4.2.0:
@@ -9577,7 +9577,7 @@ snapshots:
 
   ignore@5.3.2: {}
 
-  image-size@2.1.0: {}
+  image-size@2.2.0: {}
 
   import-meta-resolve@4.2.0: {}
 
