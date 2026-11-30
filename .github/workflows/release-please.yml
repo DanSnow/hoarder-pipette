@@ -42,7 +42,7 @@ jobs:
         with:
           ref: ${{ needs.release-please.outputs.tag_name }}
           fetch-depth: 0
-      - uses: moonrepo/setup-toolchain@v0.6.4
+      - uses: moonrepo/setup-toolchain@v0.6.5
       - uses: pnpm/action-setup@v6.1.1
         with:
           run_install: false
