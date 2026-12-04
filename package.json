@@ -84,7 +84,7 @@
     "@vitest/coverage-v8": "4.1.12",
     "@webext-core/fake-browser": "2.0.2",
     "chrome-webstore-upload-cli": "4.0.2",
-    "image-size": "2.2.0",
+    "image-size": "2.3.0",
     "knip": "6.49.0",
     "oxfmt": "0.80.0",
     "oxlint": "1.94.0",
