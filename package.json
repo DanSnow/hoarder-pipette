@@ -85,7 +85,7 @@
     "@webext-core/fake-browser": "2.0.2",
     "chrome-webstore-upload-cli": "4.0.2",
     "image-size": "2.3.0",
-    "knip": "6.49.0",
+    "knip": "6.50.0",
     "oxfmt": "0.81.0",
     "oxlint": "1.94.0",
     "playwright": "1.65.2",
