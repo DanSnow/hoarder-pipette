@@ -172,8 +172,8 @@ importers:
         specifier: 2.3.0
         version: 2.3.0
       knip:
-        specifier: 6.51.0
-        version: 6.51.0(@clack/prompts@1.9.0)
+        specifier: 6.51.1
+        version: 6.51.1(@clack/prompts@1.9.0)
       oxfmt:
         specifier: 0.81.0
         version: 0.81.0(@astrojs/compiler-rs@0.5.3)
@@ -4148,8 +4148,8 @@ packages:
     resolution: {integrity: sha512-dhG34DXATL5hSxJbIexCft8FChFXtmskoZYnoPWjXQuebWYCNkVeV3KkGegCK9CP1oswI/vQibS2GY7Em/sJJA==}
     engines: {node: '>= 8'}
 
-  knip@6.51.0:
-    resolution: {integrity: sha512-+19Qmu6w5V2WuTWONNQQ3viybzAQf1Tq/GwvQMCPDGfytNrd8UfNms8P1YpeynticVRp308dCyT3dQ+DpJTX3A==}
+  knip@6.51.1:
+    resolution: {integrity: sha512-708u8ARC50tYA/dwMrLFWwD7LeD/FQOX7uO8p2Ms9pY0xHSUtpinClv5laFTPj9dig1uHOrHKNAexOA6bADl0w==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -9448,7 +9448,7 @@ snapshots:
 
   klona@2.0.6: {}
 
-  knip@6.51.0(@clack/prompts@1.9.0):
+  knip@6.51.1(@clack/prompts@1.9.0):
     dependencies:
       formatly: 0.12.3(@clack/prompts@1.9.0)
       get-tsconfig: 4.14.3
