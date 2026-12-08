@@ -90,7 +90,7 @@
     "oxlint": "1.94.0",
     "playwright": "1.65.2",
     "prettier": "3.10.2",
-    "shadcn": "4.24.0",
+    "shadcn": "4.24.1",
     "storybook": "10.6.10",
     "tailwindcss": "4.3.5",
     "tsx": "4.23.15",
