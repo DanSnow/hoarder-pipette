@@ -93,7 +93,7 @@
     "shadcn": "4.24.1",
     "storybook": "10.6.10",
     "tailwindcss": "4.3.5",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typed-query-selector": "2.12.4",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "vite": "8.4.2",
