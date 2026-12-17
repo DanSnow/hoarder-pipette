@@ -112,8 +112,8 @@ importers:
         specifier: 1.2.107
         version: 1.2.107
       '@moonrepo/cli':
-        specifier: 2.6.9
-        version: 2.6.9
+        specifier: 2.6.10
+        version: 2.6.10
       '@storybook/addon-a11y':
         specifier: 10.6.10
         version: 10.6.10(storybook@10.6.10(@types/react@19.3.3)(prettier@3.10.2)(react@19.3.1))
@@ -1298,46 +1298,46 @@ packages:
     resolution: {integrity: sha512-rgR9yxSaAJ+bcsi/XroT/S2AfPiIWloXAnrdfYSCms9ivVju0ishu/wW0J21Ho6+ZOR1r7RyeRbjiRuF87ix5Q==}
     engines: {node: '>=20'}
 
-  '@moonrepo/cli@2.6.9':
-    resolution: {integrity: sha512-WcGJsKsXV5YQcKixLrL1Na4inORqy+LccBwjCLwmObeqqQkXhese3+ZKFS4EA2yEhB2YuEwPXJrc4a9s81vwbw==}
+  '@moonrepo/cli@2.6.10':
+    resolution: {integrity: sha512-KOZQM/5oqb9Uu6URdQvcqdwlpJEnebouuLlGFDgJoQe+mLSsBXu69X6Ps9KLBZA9AVm8WtHH7H9l3s1ekWLB+Q==}
     hasBin: true
 
-  '@moonrepo/core-linux-arm64-gnu@2.6.9':
-    resolution: {integrity: sha512-xVigK5MCfvTt6546FTY7Hd6dHFsH231PHYd35JV79mRrWvc6hEcWxoykTApwDU63PBeuFN05ON5aszl5FvJUlw==}
+  '@moonrepo/core-linux-arm64-gnu@2.6.10':
+    resolution: {integrity: sha512-ZB6z+XJYD9+Jl1FCvcXGUBleJuPEUyKtlWndNuF5k5QJo4E7ViRvc0kVqlGLdC6Ovm9aVmuh8dOMYx43HNNmlg==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@moonrepo/core-linux-arm64-musl@2.6.9':
-    resolution: {integrity: sha512-PUNKUL8FKJhYCKZVfsrpOPjTDht0kvGTt8iHJPMCxuJL7FfaKTC05kAKhiC01hnxoYLIImXcOTGIGrZjBYamjA==}
+  '@moonrepo/core-linux-arm64-musl@2.6.10':
+    resolution: {integrity: sha512-gSx+LfBF8sXRUWrHIuouCfSuNoLGzbWDyj7vKn9PVFTZN6sA+4E4E8JMzkLvI7+tZdWrxZZg41JzPrgsUuGvtg==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@moonrepo/core-linux-x64-gnu@2.6.9':
-    resolution: {integrity: sha512-uef5pftwYwpmM8lFp2JZboVOb+Osc5qnUHw/Sv9Gzp3uP1bXY0LauvRV2D0yLWu/gaea4miVVMZ5faW54ly4Wg==}
+  '@moonrepo/core-linux-x64-gnu@2.6.10':
+    resolution: {integrity: sha512-Ljf9JBCsIg/YaS/jVlVhlPzkEL1pFngvfF2dER1K3S1d5xmmqE8UucdSkcDashjtWfKXzUUlHWGu5L+CUaqrqw==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@moonrepo/core-linux-x64-musl@2.6.9':
-    resolution: {integrity: sha512-s/AWkL52rmflh0RGiFoONCLpZEArh7VF8VQpuCh2egWQT6aqE6YEBCh517zcQFb/iY6Owh8kq/e9DWxBmon6dQ==}
+  '@moonrepo/core-linux-x64-musl@2.6.10':
+    resolution: {integrity: sha512-h4I0/AMR7brF5y/UhUZ7adzzAW9qs7hux+U8S5LsUZQTvMEYO77oJgMPkIUUNLdCqxViI0/73svz9Kn54hOo4g==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@moonrepo/core-macos-arm64@2.6.9':
-    resolution: {integrity: sha512-zDK2O1li7qZmsZh/o3ehfP15Gmnt+rWAH9DR7B0qazRIA7XLwYiSpHhBmGRGzSCP2Rfw9eDa0S9ND9uNJLXXWw==}
+  '@moonrepo/core-macos-arm64@2.6.10':
+    resolution: {integrity: sha512-nZVC6vrfh4DzEtTn2Leczo3V0ZwMaDY6TBYuID8INm2Sr83+vxgfrgOMOIVJetw9NtLMZsJq4n+jdRLNub0IVA==}
     cpu: [arm64]
     os: [darwin]
 
-  '@moonrepo/core-macos-x64@2.6.9':
-    resolution: {integrity: sha512-ZkgSPiiKCyD6kRAHtfzqKj8GdVS0nNaMhWOe0U+GHSoj8ygP8+wSk2WN+cDHTCvxVBFNq8q2GB+B7WB7hiEWrw==}
+  '@moonrepo/core-macos-x64@2.6.10':
+    resolution: {integrity: sha512-9qz1lEU6HF9dPd7HC0t70NgynjDQ+0cLH6SFug/P44CwvAuzjOVjMD61dIGH/ZtOIwH4rQDvfqD5MLveiderxg==}
     cpu: [x64]
     os: [darwin]
 
-  '@moonrepo/core-windows-x64-msvc@2.6.9':
-    resolution: {integrity: sha512-1hjUEWt4zlwzeExO6MYu2XX8LaIvJZBE9CIrtayyBvUFskfyYvl9tRdBnZGZwiRkanKkLV0yKhfXjBIb5RR3EA==}
+  '@moonrepo/core-windows-x64-msvc@2.6.10':
+    resolution: {integrity: sha512-OoiCFWHJb9jycjZBO3TQG/b2AhW1fZyAFMmIUAfZYfFwx7wdTPV3t/U0b55uOwdjy8QMCmuaM/wS+ahh+Eqp6A==}
     cpu: [x64]
     os: [win32]
 
@@ -7053,37 +7053,37 @@ snapshots:
       '@modelcontextprotocol/core': 2.4.0
       zod: 4.6.7
 
-  '@moonrepo/cli@2.6.9':
+  '@moonrepo/cli@2.6.10':
     dependencies:
       detect-libc: 2.1.2
     optionalDependencies:
-      '@moonrepo/core-linux-arm64-gnu': 2.6.9
-      '@moonrepo/core-linux-arm64-musl': 2.6.9
-      '@moonrepo/core-linux-x64-gnu': 2.6.9
-      '@moonrepo/core-linux-x64-musl': 2.6.9
-      '@moonrepo/core-macos-arm64': 2.6.9
-      '@moonrepo/core-macos-x64': 2.6.9
-      '@moonrepo/core-windows-x64-msvc': 2.6.9
+      '@moonrepo/core-linux-arm64-gnu': 2.6.10
+      '@moonrepo/core-linux-arm64-musl': 2.6.10
+      '@moonrepo/core-linux-x64-gnu': 2.6.10
+      '@moonrepo/core-linux-x64-musl': 2.6.10
+      '@moonrepo/core-macos-arm64': 2.6.10
+      '@moonrepo/core-macos-x64': 2.6.10
+      '@moonrepo/core-windows-x64-msvc': 2.6.10
 
-  '@moonrepo/core-linux-arm64-gnu@2.6.9':
+  '@moonrepo/core-linux-arm64-gnu@2.6.10':
     optional: true
 
-  '@moonrepo/core-linux-arm64-musl@2.6.9':
+  '@moonrepo/core-linux-arm64-musl@2.6.10':
     optional: true
 
-  '@moonrepo/core-linux-x64-gnu@2.6.9':
+  '@moonrepo/core-linux-x64-gnu@2.6.10':
     optional: true
 
-  '@moonrepo/core-linux-x64-musl@2.6.9':
+  '@moonrepo/core-linux-x64-musl@2.6.10':
     optional: true
 
-  '@moonrepo/core-macos-arm64@2.6.9':
+  '@moonrepo/core-macos-arm64@2.6.10':
     optional: true
 
-  '@moonrepo/core-macos-x64@2.6.9':
+  '@moonrepo/core-macos-x64@2.6.10':
     optional: true
 
-  '@moonrepo/core-windows-x64-msvc@2.6.9':
+  '@moonrepo/core-windows-x64-msvc@2.6.10':
     optional: true
 
   '@napi-rs/wasm-runtime@1.2.3(@emnapi/core@1.11.0)(@emnapi/runtime@1.11.0)':
