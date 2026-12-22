@@ -29,7 +29,7 @@
     "postinstall": "wxt prepare"
   },
   "dependencies": {
-    "@base-ui/react": "1.9.0",
+    "@base-ui/react": "1.10.0",
     "@orpc/client": "1.17.4",
     "@orpc/hey-api": "1.17.4",
     "@orpc/server": "1.17.4",
