@@ -6,6 +6,11 @@ on:
 
 name: test
 
+env:
+  # moonrepo was renamed to titon and ghcr.io/moonrepo is gone.
+  # Remove once moon pulls its built-in plugins from titon by default.
+  MOON_BUILTIN_REGISTRY_NAMESPACE: titon
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -13,7 +18,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
-      - uses: moonrepo/setup-toolchain@v0.6.5
+      - uses: titon/setup-toolchain@v0.6.5
       - uses: pnpm/action-setup@v6.1.1
         with:
           run_install: false
